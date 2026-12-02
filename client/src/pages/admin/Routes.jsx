@@ -287,7 +287,7 @@ export default function RoutesPage() {
             </div>
           </div>
 
-          <div className="p-6 border-t border-gray-100 shrink-0">
+                    <div className="p-6 pb-24 md:pb-6 border-t border-gray-100 shrink-0 bg-white">
             <button 
               type="submit" 
               disabled={createMutation.isPending || updateMutation.isPending}

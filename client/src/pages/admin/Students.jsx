@@ -370,7 +370,8 @@ export default function Students() {
             </div>
           </div>
 
-          <div className="p-6 border-t border-gray-100 shrink-0">
+          {/* 👇 FIXED: Added pb-24 md:pb-6 */}
+          <div className="p-6 pb-24 md:pb-6 border-t border-gray-100 shrink-0 bg-white">
             <button type="submit" disabled={createMutation.isPending || updateMutation.isPending} className="w-full py-3 bg-black text-white rounded-md text-[13px] font-medium hover:bg-gray-800 transition-colors disabled:opacity-50">
               {createMutation.isPending || updateMutation.isPending ? 'Saving...' : (editing ? 'Save Changes' : 'Add Student')}
             </button>
@@ -390,7 +391,8 @@ export default function Students() {
           <button onClick={closeLinkDrawer} className="p-2 hover:bg-gray-100 rounded-full transition-colors"><X className="w-4 h-4" /></button>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-6 space-y-6">
+        {/* 👇 FIXED: Added pb-32 md:pb-6 to the scrollable area */}
+        <div className="flex-1 overflow-y-auto p-6 pb-32 md:pb-6 space-y-6">
           {/* Existing Parents */}
           {linkStudent?.parentIds?.length > 0 && (
             <div>
