@@ -23,7 +23,7 @@ function baseCookieOptions(path = '/') {
   return {
     httpOnly: true,
     secure: isProd,
-    sameSite: 'lax',
+    sameSite:  isProd ? 'none' : 'lax',
     path,
   };
 }
@@ -32,7 +32,7 @@ function setAccessCookie(res, accessToken) {
   res.cookie('at', accessToken, {
     httpOnly: true,
     secure: config.env === 'production',
-    sameSite: 'lax',
+    sameSite: config.env === 'production' ? 'none' : 'lax',
     path: '/',
     maxAge: 15 * 60 * 1000,
   });
