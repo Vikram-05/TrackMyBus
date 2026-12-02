@@ -1,0 +1,18 @@
+:root {
+  --primary-50: #ea5a0c51;
+  --primary-100: #ea5a0c80;
+  --primary-500: #ea5a0cbb;
+  --primary-600: #ea5a0ce2;
+  --primary-700: #ea5a0c;
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --border: #E2E8F0;
+  --text: #0F172A;
+  --text-muted: #64748B;
+  --success: #16A34A;
+  --warning: #D97706;
+  --danger: #DC2626;
+  --radius-card: 12px;
+  --radius-input: 8px;
+  --ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
